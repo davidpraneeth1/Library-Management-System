@@ -1,0 +1,233 @@
+/* ============================================================
+   Employee Management System - Premium Theme
+   Dark Blue + White | Bootstrap 5 companion stylesheet
+   ============================================================ */
+
+:root {
+  --ems-navy-900: #0b1b33;
+  --ems-navy-800: #112a4d;
+  --ems-navy-700: #163a66;
+  --ems-blue-600: #1f4fa3;
+  --ems-blue-500: #2f6fd1;
+  --ems-accent: #3ddc97;
+  --ems-danger: #e5484d;
+  --ems-text-muted: #7d8aa3;
+  --ems-radius: 14px;
+  --ems-shadow: 0 10px 30px rgba(11, 27, 51, 0.12);
+}
+
+body {
+  background: #f4f7fb;
+  color: #1c2b45;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Animations ---------- */
+@keyframes emsFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.ems-animate {
+  animation: emsFadeUp 0.5s ease both;
+}
+.ems-animate-delay-1 { animation-delay: .08s; }
+.ems-animate-delay-2 { animation-delay: .16s; }
+.ems-animate-delay-3 { animation-delay: .24s; }
+.ems-animate-delay-4 { animation-delay: .32s; }
+
+/* ---------- Navbar ---------- */
+.ems-navbar {
+  background: linear-gradient(90deg, var(--ems-navy-900) 0%, var(--ems-blue-600) 100%);
+  box-shadow: 0 4px 18px rgba(11, 27, 51, 0.25);
+}
+.ems-navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: .3px;
+  color: #fff !important;
+}
+.ems-navbar .navbar-brand i { color: var(--ems-accent); }
+.ems-navbar .nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: .5rem .9rem !important;
+  transition: background-color .2s ease, color .2s ease;
+}
+.ems-navbar .nav-link:hover,
+.ems-navbar .nav-link.active {
+  background-color: rgba(255,255,255,0.12);
+  color: #fff !important;
+}
+.ems-navbar .nav-link.logout-link:hover {
+  background-color: var(--ems-danger);
+}
+
+/* ---------- Hero (public pages) ---------- */
+.ems-hero {
+  background: radial-gradient(1200px 500px at 10% -10%, rgba(61,220,151,.18), transparent),
+              linear-gradient(135deg, var(--ems-navy-900) 0%, var(--ems-blue-600) 100%);
+  color: #fff;
+  border-radius: 0 0 32px 32px;
+  padding: 72px 0 90px;
+}
+.ems-hero h1 { font-weight: 800; }
+.ems-hero .lead { color: rgba(255,255,255,0.85); }
+
+/* ---------- Generic Cards ---------- */
+.ems-card {
+  background: #fff;
+  border: none;
+  border-radius: var(--ems-radius);
+  box-shadow: var(--ems-shadow);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.ems-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(11, 27, 51, 0.18);
+}
+
+.ems-auth-card {
+  max-width: 460px;
+  margin: -60px auto 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.ems-form-wide {
+  max-width: 760px;
+  margin: -60px auto 40px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- Buttons ---------- */
+.btn-ems-primary {
+  background: linear-gradient(90deg, var(--ems-blue-600), var(--ems-blue-500));
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: .65rem 1.2rem;
+  transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+.btn-ems-primary:hover {
+  color: #fff;
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(31, 79, 163, .35);
+}
+.btn-ems-outline {
+  border: 2px solid rgba(255,255,255,.7);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.btn-ems-outline:hover {
+  background: #fff;
+  color: var(--ems-navy-800);
+}
+
+/* ---------- Stat Cards ---------- */
+.ems-stat-card {
+  border-radius: var(--ems-radius);
+  padding: 22px 24px;
+  color: #fff;
+  box-shadow: var(--ems-shadow);
+  transition: transform .2s ease;
+}
+.ems-stat-card:hover { transform: translateY(-4px); }
+.ems-stat-card .ems-stat-icon {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,.18);
+  font-size: 1.3rem;
+}
+.ems-stat-card h3 { font-weight: 800; margin-bottom: 0; }
+.ems-stat-card small { color: rgba(255,255,255,.85); }
+
+.bg-grad-blue   { background: linear-gradient(135deg, #1f4fa3, #0b1b33); }
+.bg-grad-green  { background: linear-gradient(135deg, #1fab6b, #0b3d2a); }
+.bg-grad-amber  { background: linear-gradient(135deg, #d98b1f, #7a4705); }
+.bg-grad-violet { background: linear-gradient(135deg, #6a3fd1, #2c1766); }
+
+/* ---------- Sidebar (dashboard layout) ---------- */
+.ems-sidebar {
+  background: linear-gradient(180deg, var(--ems-navy-900), var(--ems-navy-800));
+  min-height: calc(100vh - 64px);
+  color: #cfe0ff;
+}
+.ems-sidebar .nav-link {
+  color: #cfe0ff;
+  border-radius: 10px;
+  margin: 2px 10px;
+  padding: .65rem .9rem;
+  font-weight: 500;
+  transition: background-color .2s ease, padding-left .2s ease;
+}
+.ems-sidebar .nav-link i { width: 22px; }
+.ems-sidebar .nav-link:hover {
+  background-color: rgba(255,255,255,.08);
+  padding-left: 1.1rem;
+}
+.ems-sidebar .nav-link.active {
+  background-color: var(--ems-blue-600);
+  color: #fff;
+}
+
+/* ---------- Tables ---------- */
+.ems-table-card { border-radius: var(--ems-radius); overflow: hidden; }
+.table-ems thead {
+  background: linear-gradient(90deg, var(--ems-navy-800), var(--ems-blue-600));
+  color: #fff;
+}
+.table-ems tbody tr { transition: background-color .15s ease; }
+.table-ems tbody tr:hover { background-color: #eef4ff; }
+.table-ems td, .table-ems th { vertical-align: middle; }
+
+.ems-badge-id {
+  background: #eef2ff;
+  color: var(--ems-blue-600);
+  font-weight: 700;
+  border-radius: 20px;
+  padding: .3em .7em;
+}
+
+/* ---------- Forms ---------- */
+.ems-card .form-label { font-weight: 600; color: var(--ems-navy-800); }
+.ems-card .form-control,
+.ems-card .form-select {
+  border-radius: 10px;
+  border: 1px solid #d9e2ef;
+  padding: .6rem .8rem;
+}
+.ems-card .form-control:focus,
+.ems-card .form-select:focus {
+  border-color: var(--ems-blue-500);
+  box-shadow: 0 0 0 .2rem rgba(47,111,209,.15);
+}
+.ems-input-icon {
+  position: absolute;
+  left: 14px; top: 50%;
+  transform: translateY(-50%);
+  color: var(--ems-text-muted);
+}
+.ems-input-group input { padding-left: 2.4rem; }
+
+/* ---------- Footer ---------- */
+.ems-footer {
+  color: var(--ems-text-muted);
+  font-size: .9rem;
+  padding: 24px 0;
+}
+
+/* ---------- Misc ---------- */
+.ems-section-title {
+  font-weight: 700;
+  color: var(--ems-navy-800);
+}
+.ems-divider { border-top: 1px dashed #d9e2ef; }
